@@ -1,3 +1,6 @@
+The following describe supported CVTS equations for each geographic FIA region. "Supported" in this sense
+means that the package was able to successfully build the equation for the given region and species codes.
+Values produced by these functions have not been tested in a formal setting. 
 
 <details><summary>AZ_N_NM_N</summary><p>
 
